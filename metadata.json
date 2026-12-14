@@ -1,0 +1,6 @@
+{
+  "name": "Venkatesh Enterprises",
+  "description": "Trusted supplier of Aqua drinking water, 20L hygienic water jars, and ISO-grade AdBlue (DEF) in Baramati, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
